@@ -151,36 +151,36 @@ CATEGORIES = {
                 "url": "https://nowtoronto.com/feed/",
                 "max_age_hours": 24,
                 "max_items": 2
-            },
-
-            {
-                "name": "Toronto-Google.com",
-                "url": "https://news.google.com/rss/search?q=Toronto&hl=en-CA&gl=CA&ceid=CA:en",
-                "max_age_hours": 24,
-                "max_items": 0
-            }
-
+            }          
         ]
     },
-      "📈 Trending": {
+    "🛕 India": {
         "feeds": [
 
-            {
-                "name": "Viral  News",
-                "url": "https://www.google.com/alerts/feeds/12992764234649873012/18319230502453884600",
+             {
+                "name": "National-Google.com",
+                #"url": "https://news.google.com/rss/search?q=India&hl=en-IN&gl=IN&ceid=IN:en",
+                "url": "https://news.google.com/rss/topics/CAAqJQgKIh9DQkFTRVFvSUwyMHZNRE55YXpBU0JXVnVMVWRDS0FBUAE?hl=en-IN&gl=IN&ceid=IN%3Aen",
                 "max_age_hours": 24,
-                "max_items": 5
+                "max_items": 10
             },
+            
             {
-                "name": "Trending  News",
-                "url": "https://www.google.com/alerts/feeds/12992764234649873012/15504733629740708398",
+                "name": "National-TheHindu",
+                "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+                "max_age_hours": 24,
+                "max_items": 0
+            },
+
+            {
+                "name": "National-TimesofIndia",
+                "url": "http://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
                 "max_age_hours": 24,
                 "max_items": 5
-            }
+            }           
 
         ]
     },
-    
 
     "🌆 Bengaluru": {
     "feeds": [
@@ -188,18 +188,7 @@ CATEGORIES = {
             "name": "Bengaluru-Google",
             "url": "https://news.google.com/rss/search?q=Bengaluru&hl=en-IN&gl=IN&ceid=IN:en",
             "max_age_hours": 24,
-            "max_items": 3
-        }
-    ]
-},
-
-"🌆 Asansol": {
-    "feeds": [
-        {
-            "name": "Asansol-Google",
-            "url": "https://news.google.com/rss/search?q=Asansol&hl=en-IN&gl=IN&ceid=IN:en",
-            "max_age_hours": 24,
-            "max_items": 2
+            "max_items": 5
         }
     ]
 },
@@ -208,23 +197,14 @@ CATEGORIES = {
     "feeds": [
         {
             "name": "Kolkata-Google",
-            "url": "https://news.google.com/rss/search?q=Kolkata&hl=en-IN&gl=IN&ceid=IN:en",
+            #"url": "https://news.google.com/rss/search?q=Kolkata&hl=en-IN&gl=IN&ceid=IN:en",
+"url": "https://news.google.com/rss/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE/sections/CAQiTkNCSVNORG9JYkc5allXeGZkakpDRUd4dlkyRnNYM1l5WDNObFkzUnBiMjV5Q2hJSUwyMHZNR04yZHpsNkNnb0lMMjB2TUdOMmR6a29BQSowCAAqLAgKIiZDQklTRmpvSWJHOWpZV3hmZGpKNkNnb0lMMjB2TUdOMmR6a29BQVABUAE?hl=en-IN&gl=IN&ceid=IN%3Aen",
             "max_age_hours": 24,
-            "max_items": 2
+            "max_items": 5
         }
     ]
 },
 
-"🌆 Ranchi": {
-    "feeds": [
-        {
-            "name": "Ranchi-Google",
-            "url": "https://news.google.com/rss/search?q=Ranchi&hl=en-IN&gl=IN&ceid=IN:en",
-            "max_age_hours": 24,
-            "max_items": 2
-        }
-    ]
-},
         
 
     "📰 Editorial": {
@@ -234,21 +214,21 @@ CATEGORIES = {
                 "name": "Opinion-TheHindu",
                 "url": "https://www.thehindu.com/opinion/editorial/feeder/default.rss",
                 "max_age_hours": 24,
-                "max_items": 2
+                "max_items": 5
             },
 
             {
                 "name": "Blog-TimesofIndia",
                 "url": "http://blogs.timesofindia.indiatimes.com/feed/defaultrss",
                 "max_age_hours": 24,
-                "max_items": 2
+                "max_items": 5
             },
             
             {
                 "name": "Opinion-TheStatesman",
                 "url": "https://www.thestatesman.com/rss/opinion",
                 "max_age_hours": 24,
-                "max_items": 2
+                "max_items": 5
             },
             
             
@@ -275,58 +255,29 @@ CATEGORIES = {
                 "url": "https://timesofindia.indiatimes.com/technology/tech-news/rssfeeds/66949542.cms",
                 "max_age_hours": 24,
                 "max_items": 2
-            },
+            }          
+
+        ]
+    },
+
+  "📈 Trending": {
+        "feeds": [
 
             {
-                "name": "AI-Google",
-                "url": "https://news.google.com/rss/search?q=artificial+intelligence&hl=en-IN&gl=IN&ceid=IN:en",
+                "name": "Viral  News",
+                "url": "https://www.google.com/alerts/feeds/12992764234649873012/18319230502453884600",
                 "max_age_hours": 24,
-                "max_items": 2
-            },
-
-            {
-                "name": "Tech-BBC",
-                "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-                "max_age_hours": 24,
-                "max_items": 0
+                "max_items": 5
             },
             {
-                "name": "AI-Indianexpress",
-                "url": "https://indianexpress.com/section/technology/artificial-intelligence/feed/",
+                "name": "Trending  News",
+                "url": "https://www.google.com/alerts/feeds/12992764234649873012/15504733629740708398",
                 "max_age_hours": 24,
-                "max_items": 4
+                "max_items": 5
             }
 
         ]
     },
-"🛕 India": {
-        "feeds": [
-
-            {
-                "name": "National-TheHindu",
-                "url": "https://www.thehindu.com/news/national/feeder/default.rss",
-                "max_age_hours": 24,
-                "max_items": 0
-            },
-
-            {
-                "name": "National-TimesofIndia",
-                "url": "http://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
-                "max_age_hours": 24,
-                "max_items": 0
-            },
-
-            {
-                "name": "National-Google.com",
-                "url": "https://news.google.com/rss/search?q=India&hl=en-IN&gl=IN&ceid=IN:en",
-                "max_age_hours": 24,
-                "max_items": 2
-            }
-
-        ]
-    }
-  
-
 }
 
 # ======================================
@@ -390,6 +341,7 @@ today = datetime.now().strftime("%d %B %Y")
 
 html = f"""
 <html>
+<head><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="utf-8"></head>
 <body style="font-family:Arial;background:#f4f6f8;padding:20px;">
 
 <div style="
@@ -582,8 +534,15 @@ for category, config in CATEGORIES.items():
 # EMAIL FOOTER
 # ======================================
 
-html += """
+PAGE_URL = "https://tesla4unme.github.io/daily-news-agent/"
+
+html += f"""
 <hr>
+<p style="text-align:center;margin:20px 0">
+<a href="{PAGE_URL}" style="background:#1a73e8;color:white;padding:12px 28px;border-radius:25px;text-decoration:none;font-weight:bold">
+🌐 Open full digest in browser
+</a>
+</p>
 <p style="font-size:12px;color:gray;text-align:center">
 Generated from RSS feeds
 </p>
@@ -613,3 +572,24 @@ with smtplib.SMTP("smtp.gmail.com",587) as server:
     server.sendmail(sender_email,receiver_email,msg.as_string())
 
 print("Email sent successfully.")
+
+# ======================================
+# PUBLISH WEB PAGE (GitHub Pages)
+# ======================================
+import subprocess
+
+os.makedirs("docs", exist_ok=True)
+with open("docs/index.html", "w", encoding="utf-8") as f:
+    f.write(html)
+print("Web page saved to docs/index.html")
+
+try:
+    subprocess.run(["git", "config", "user.name", "digest-bot"], check=True)
+    subprocess.run(["git", "config", "user.email", "digest-bot@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "add", "docs/index.html"], check=True)
+    # commit returns non-zero if nothing changed, so don't use check=True
+    subprocess.run(["git", "commit", "-m", "update digest"])
+    subprocess.run(["git", "push"], check=True)
+    print("Web page published.")
+except Exception as e:
+    print(f"Publish failed: {e}")
