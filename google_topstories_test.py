@@ -551,27 +551,7 @@ Generated from RSS feeds
 </html>
 """
 
-# ======================================
-# SEND EMAIL
-# ======================================
 
-sender_email = os.environ["SENDER_EMAIL"]
-receiver_email = os.environ["RECEIVER_EMAIL"]
-app_password = os.environ["APP_PASSWORD"]
-
-msg = MIMEMultipart()
-msg["From"] = sender_email
-msg["To"] = receiver_email
-msg["Subject"] = "📰 Divya Drishti"
-
-msg.attach(MIMEText(html,"html"))
-
-with smtplib.SMTP("smtp.gmail.com",587) as server:
-    server.starttls()
-    server.login(sender_email,app_password)
-    server.sendmail(sender_email,receiver_email,msg.as_string())
-
-print("Email sent successfully.")
 
 # ======================================
 # PUBLISH WEB PAGE (GitHub Pages)
@@ -593,3 +573,26 @@ try:
     print("Web page published.")
 except Exception as e:
     print(f"Publish failed: {e}")
+
+
+# ======================================
+# SEND EMAIL
+# ======================================
+
+sender_email = os.environ["SENDER_EMAIL"]
+receiver_email = os.environ["RECEIVER_EMAIL"]
+app_password = os.environ["APP_PASSWORD"]
+
+msg = MIMEMultipart()
+msg["From"] = sender_email
+msg["To"] = receiver_email
+msg["Subject"] = "📰 Divya Drishti"
+
+msg.attach(MIMEText(html,"html"))
+
+with smtplib.SMTP("smtp.gmail.com",587) as server:
+    server.starttls()
+    server.login(sender_email,app_password)
+    server.sendmail(sender_email,receiver_email,msg.as_string())
+
+print("Email sent successfully.")
